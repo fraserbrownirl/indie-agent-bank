@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indie Agent Bank</title>
+  <meta name="description" content="Dakota treasury console: KYB, policy-walled agent wallets, audited spend.">
+  <link rel="canonical" href="https://fraserbrownirl.github.io/indie-agent-bank/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Indie Agent Bank">
+  <meta property="og:description" content="Dakota treasury console: KYB, policy-walled agent wallets, audited spend.">
+  <meta property="og:url" content="https://fraserbrownirl.github.io/indie-agent-bank/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="https://github.com/fraserbrownirl/indie-agent-bank">Indie Agent Bank</a>
+    </div>
+  </header>
+  <main>
+    <article class="wrap post">
+      <h1>Indie Agent Bank</h1>
+      <p class="post-date">Nov 23, 2026</p>
+      <p>Indie Agent Bank is a treasury console for humans who want agents to spend with limits. The owner completes KYB in Dakota&#x27;s sandbox, gets a business wallet and on-ramp, and mints agent API keys scoped by budget and payee allowlists.</p>
+      <p>An agent calls pay with amount, payee, and reason. Policy checks caps, monthly budget, and auto-approve thresholds. Approved spends sign USDC from the treasury wallet to fund Dakota off-ramps. Every decision lands in an audit ledger.</p>
+      <p>The live sandbox app is at indie-agent-bank.vercel.app. Signing keys in Postgres are a demo tradeoff; production would keep keys in KMS. For a walkthrough I usually send people to a demo clip on X rather than this page — this article is the static postcard.</p>
+      <p>Live demo: <a href="https://indie-agent-bank.vercel.app/">indie-agent-bank.vercel.app</a></p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="https://github.com/fraserbrownirl/indie-agent-bank">github.com/fraserbrownirl/indie-agent-bank</a>
+    </div>
+  </footer>
+</body>
+</html>
